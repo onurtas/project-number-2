@@ -1,140 +1,140 @@
 {
-  "refreshed_utc": "2026-12-22T13:40:47.856380+00:00",
-  "baseline_start": "2026-11-22T13:40:47.856380+00:00",
-  "baseline_end": "2026-12-22T07:40:47.856380+00:00",
+  "refreshed_utc": "2026-12-23T13:19:28.198391+00:00",
+  "baseline_start": "2026-11-23T13:19:28.198391+00:00",
+  "baseline_end": "2026-12-23T07:19:28.198391+00:00",
   "coins": [
     {
       "label": "Bitcoin",
       "mcap_rank": 1,
-      "n_baseline": 9732,
-      "tone_baseline": -1.6392242211311125,
-      "std_baseline": 2.370974435632395
+      "n_baseline": 9834,
+      "tone_baseline": -1.6411851879655763,
+      "std_baseline": 2.3677498550360454
     },
     {
       "label": "Ethereum",
       "mcap_rank": 2,
-      "n_baseline": 1193,
-      "tone_baseline": -1.0050961099250095,
-      "std_baseline": 2.1107755231761116
+      "n_baseline": 1239,
+      "tone_baseline": -0.9024620002429797,
+      "std_baseline": 2.153603213195107
     },
     {
       "label": "XRP",
       "mcap_rank": 3,
-      "n_baseline": 1111,
-      "tone_baseline": -0.28108976410537295,
-      "std_baseline": 2.504457856932836
+      "n_baseline": 1116,
+      "tone_baseline": -0.33408024231711686,
+      "std_baseline": 2.5481683001883297
     },
     {
       "label": "Binance",
       "mcap_rank": 4,
-      "n_baseline": 2282,
-      "tone_baseline": -1.210187223448338,
-      "std_baseline": 3.158198452327067
+      "n_baseline": 2340,
+      "tone_baseline": -1.18853343877047,
+      "std_baseline": 3.127075603016715
     },
     {
       "label": "Solana",
       "mcap_rank": 5,
-      "n_baseline": 722,
-      "tone_baseline": -0.15060148805630438,
-      "std_baseline": 2.3476796709881964
+      "n_baseline": 734,
+      "tone_baseline": -0.17164208963520344,
+      "std_baseline": 2.4014411056136393
     },
     {
       "label": "Dogecoin",
       "mcap_rank": 6,
-      "n_baseline": 287,
-      "tone_baseline": -0.6185644382217377,
-      "std_baseline": 1.3777969494942233
+      "n_baseline": 283,
+      "tone_baseline": -0.6721853580764148,
+      "std_baseline": 1.2912605073435468
     },
     {
       "label": "Bitcoin Cash",
       "mcap_rank": 7,
-      "n_baseline": 75,
-      "tone_baseline": 0.20482935996418675,
-      "std_baseline": 3.0096528938963254
+      "n_baseline": 76,
+      "tone_baseline": 0.19641620200019994,
+      "std_baseline": 2.994276018499063
     },
     {
       "label": "Cardano",
       "mcap_rank": 8,
-      "n_baseline": 313,
-      "tone_baseline": -0.25591994937042717,
-      "std_baseline": 1.8751226566084216
+      "n_baseline": 310,
+      "tone_baseline": -0.3329324704797756,
+      "std_baseline": 1.7650177446194697
     },
     {
       "label": "Hyperliquid",
       "mcap_rank": 9,
-      "n_baseline": 251,
-      "tone_baseline": -0.1318128787968366,
-      "std_baseline": 1.7824388637271649
+      "n_baseline": 258,
+      "tone_baseline": -0.1472593419771514,
+      "std_baseline": 1.7523020632778037
     },
     {
       "label": "Monero",
       "mcap_rank": 10,
-      "n_baseline": 198,
-      "tone_baseline": -0.6281587817954557,
-      "std_baseline": 1.5257996258685291
+      "n_baseline": 197,
+      "tone_baseline": -0.632475503398148,
+      "std_baseline": 1.548074806079973
     },
     {
       "label": "Chainlink",
       "mcap_rank": 11,
-      "n_baseline": 250,
-      "tone_baseline": -0.4724521661654608,
-      "std_baseline": 1.5521658660888298
+      "n_baseline": 249,
+      "tone_baseline": -0.4885450535737148,
+      "std_baseline": 1.5532316800333312
     },
     {
       "label": "Litecoin",
       "mcap_rank": 12,
-      "n_baseline": 203,
-      "tone_baseline": -0.7129147770150771,
-      "std_baseline": 1.2843780318105233
+      "n_baseline": 200,
+      "tone_baseline": -0.7179566158384854,
+      "std_baseline": 1.2586617060598675
     },
     {
       "label": "Shiba Inu",
       "mcap_rank": 13,
-      "n_baseline": 117,
-      "tone_baseline": -0.29242572995832494,
-      "std_baseline": 2.297445178276434
+      "n_baseline": 119,
+      "tone_baseline": -0.38292367768996854,
+      "std_baseline": 2.3730539287320984
     },
     {
       "label": "Toncoin",
       "mcap_rank": 14,
       "n_baseline": 8,
-      "tone_baseline": -0.8222942654645788,
+      "tone_baseline": -0.8222942654645787,
       "std_baseline": 3.1642670607166696
     },
     {
       "label": "Polkadot",
       "mcap_rank": 15,
-      "n_baseline": 16,
-      "tone_baseline": -0.9312194494174411,
-      "std_baseline": 3.1183007415629405
+      "n_baseline": 17,
+      "tone_baseline": -0.9204808407225491,
+      "std_baseline": 3.019606339630866
     },
     {
       "label": "Uniswap",
       "mcap_rank": 16,
       "n_baseline": 25,
       "tone_baseline": -0.5574846878429704,
-      "std_baseline": 2.7399348354991826
+      "std_baseline": 2.739934835499182
     },
     {
       "label": "Aave",
       "mcap_rank": 17,
       "n_baseline": 35,
-      "tone_baseline": -0.21648391098230116,
-      "std_baseline": 2.708185008601112
+      "tone_baseline": -0.29167188090711305,
+      "std_baseline": 2.662940576900177
     },
     {
       "label": "Bittensor",
       "mcap_rank": 18,
       "n_baseline": 7,
-      "tone_baseline": 0.13504303221877273,
-      "std_baseline": 1.843057064203069
+      "tone_baseline": 0.13504303221877278,
+      "std_baseline": 1.8430570642030688
     },
     {
       "label": "Zcash",
       "mcap_rank": 19,
-      "n_baseline": 136,
-      "tone_baseline": -1.0034941590297097,
-      "std_baseline": 1.8407878347713926
+      "n_baseline": 152,
+      "tone_baseline": -0.9988048807722242,
+      "std_baseline": 1.8064904430015918
     },
     {
       "label": "VeChain",
@@ -154,8 +154,8 @@
       "label": "Aptos",
       "mcap_rank": 22,
       "n_baseline": 63,
-      "tone_baseline": -0.26391345376554304,
-      "std_baseline": 3.0687957181393033
+      "tone_baseline": -0.39543521386485975,
+      "std_baseline": 3.084649520447091
     },
     {
       "label": "Arbitrum",
@@ -168,36 +168,36 @@
       "label": "Algorand",
       "mcap_rank": 24,
       "n_baseline": 17,
-      "tone_baseline": -0.4153837857507481,
-      "std_baseline": 2.173932510766294
+      "tone_baseline": -0.415383785750748,
+      "std_baseline": 2.1739325107662935
     },
     {
       "label": "Tezos",
       "mcap_rank": 25,
       "n_baseline": 11,
-      "tone_baseline": -1.6493719303178886,
+      "tone_baseline": -1.649371930317889,
       "std_baseline": 3.2722017845880353
     },
     {
       "label": "Hedera",
       "mcap_rank": 28,
-      "n_baseline": 37,
-      "tone_baseline": -0.5851797050843018,
-      "std_baseline": 1.7612827328877165
+      "n_baseline": 36,
+      "tone_baseline": -0.5186811493683552,
+      "std_baseline": 1.8352521023736332
     },
     {
       "label": "Avalanche",
       "mcap_rank": 29,
-      "n_baseline": 53,
-      "tone_baseline": -0.4973267919187427,
-      "std_baseline": 1.3168468514408507
+      "n_baseline": 50,
+      "tone_baseline": -0.5597229756476103,
+      "std_baseline": 1.279227032532319
     },
     {
       "label": "Sui",
       "mcap_rank": 30,
-      "n_baseline": 38,
-      "tone_baseline": -0.5362530770057898,
-      "std_baseline": 1.8295796019251782
+      "n_baseline": 40,
+      "tone_baseline": -0.5547907108558014,
+      "std_baseline": 1.8953879258307949
     },
     {
       "label": "Cronos",
@@ -209,16 +209,16 @@
     {
       "label": "Stellar",
       "mcap_rank": 32,
-      "n_baseline": 83,
-      "tone_baseline": 0.5716716251486691,
-      "std_baseline": 1.8843707252227888
+      "n_baseline": 86,
+      "tone_baseline": 0.5754046149226962,
+      "std_baseline": 1.872821015139167
     },
     {
       "label": "Pepe",
       "mcap_rank": 33,
-      "n_baseline": 22,
-      "tone_baseline": 0.3297933534529139,
-      "std_baseline": 2.652522185009081
+      "n_baseline": 18,
+      "tone_baseline": -0.6497793236733279,
+      "std_baseline": 1.4874372517915952
     },
     {
       "label": "Cosmos",
@@ -245,29 +245,29 @@
       "label": "The Sandbox",
       "mcap_rank": 39,
       "n_baseline": 16,
-      "tone_baseline": -0.0746343570389979,
-      "std_baseline": 1.413685013622379
+      "tone_baseline": -0.07463435703899785,
+      "std_baseline": 1.4136850136223793
     },
     {
       "label": "Internet Computer",
       "mcap_rank": 40,
       "n_baseline": 7,
       "tone_baseline": -1.8209759403542032,
-      "std_baseline": 2.502136089979947
+      "std_baseline": 2.5021360899799467
     },
     {
       "label": "Render",
       "mcap_rank": 42,
       "n_baseline": 5,
-      "tone_baseline": -0.25323124329426744,
+      "tone_baseline": -0.2532312432942674,
       "std_baseline": 1.7278694286571268
     },
     {
       "label": "Stacks",
       "mcap_rank": 43,
-      "n_baseline": 1,
-      "tone_baseline": 1.24688279301746,
-      "std_baseline": null
+      "n_baseline": 2,
+      "tone_baseline": 2.28584548858034,
+      "std_baseline": 1.4693151348647342
     },
     {
       "label": "Sei",
@@ -280,29 +280,29 @@
       "label": "Maker",
       "mcap_rank": 46,
       "n_baseline": 15,
-      "tone_baseline": -2.8334255843784395,
-      "std_baseline": 2.9253385228351805
+      "tone_baseline": -2.9750859962461655,
+      "std_baseline": 2.9080156708165394
     },
     {
       "label": "Near",
       "mcap_rank": 47,
-      "n_baseline": 8,
-      "tone_baseline": -1.0870641189823915,
-      "std_baseline": 2.7392512662407857
+      "n_baseline": 10,
+      "tone_baseline": -1.1654537372519396,
+      "std_baseline": 2.6001139732212404
     },
     {
       "label": "Polygon",
       "mcap_rank": 48,
       "n_baseline": 14,
-      "tone_baseline": -0.582865440783007,
+      "tone_baseline": -0.5828654407830073,
       "std_baseline": 2.309864904291331
     },
     {
       "label": "Quant",
       "mcap_rank": 50,
-      "n_baseline": 13,
-      "tone_baseline": 1.6915686445185938,
-      "std_baseline": 5.24266643311174
+      "n_baseline": 7,
+      "tone_baseline": 0.3529319755339273,
+      "std_baseline": 7.102210402145751
     }
   ]
 }
